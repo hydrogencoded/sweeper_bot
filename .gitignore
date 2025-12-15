@@ -1,0 +1,8 @@
+# Ignore node modules
+node_modules/
+
+# Ignore package lock (optional, recommended sometimes)
+package-lock.json
+
+# Ignore environment variables (always)
+.env
